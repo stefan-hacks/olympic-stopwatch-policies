@@ -23,4 +23,4 @@ We are not liable for any damages, losses, or malfunctions arising from its use.
 
 ## 6. Contact
 For questions regarding these terms, contact us at:  
-📧 **[Your Email Address]**
+📧 **[cmdredltd@proton.me]**

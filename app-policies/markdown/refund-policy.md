@@ -13,4 +13,4 @@ All refund requests must be submitted through and are subject to **Google Play�
 If you experience any issues with your purchase:
 1. Please first contact **Google Play support** for refund assistance.  
 2. If further help is needed, reach out to us at:  
-📧 **[Your Email Address]**
+📧 **[cmdredltd@proton.me]**

@@ -23,4 +23,4 @@ If our data practices change in the future, we will update this policy and compl
 
 ## 5. Contact Us
 If you have any questions about this Privacy Policy, contact us at:  
-📧 **[Your Email Address]**
+📧 **[cmdredltd@proton.me]**
